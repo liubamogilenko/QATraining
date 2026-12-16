@@ -122,11 +122,6 @@ Add 3 ACs for Table Test
 ### game logic - determine a winner, handle turns
 ### CLI client - all communication  with player
 
-## Increment 2 - CLI app in TS
-
-## Increment 3 - Webapp in TS and React
-
-
 # Game structure
 
 Bet
