@@ -1,0 +1,20 @@
+{
+  "name": "blackjack",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "src/Main.js",
+  "scripts": {
+    "start": "node src/Main.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "seedrandom": "^3.0.5"
+  },
+  "devDependencies": {
+    "@lydell/node-pty": "^1.2.0-beta.18"
+  }
+}
